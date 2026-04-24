@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureTrade - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Intentional vulnerability: Outdated jQuery 2.1.4 -->
+    <script src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SecureTrade Dashboard</h1>
+            <nav>
+                <span id="userGreeting"></span>
+                <button id="logoutBtn" class="btn">Logout</button>
+            </nav>
+        </header>
+        <main class="dashboard">
+            <section class="trade-search">
+                <h3>Search Trades</h3>
+                <div class="search-form">
+                    <input type="text" id="searchInput" placeholder="Search by symbol...">
+                    <button id="searchBtn" class="btn">Search</button>
+                </div>
+            </section>
+            
+            <section class="trade-history">
+                <h3>Your Trades</h3>
+                <table id="tradesTable">
+                    <thead>
+                        <tr>
+                            <th>Symbol</th>
+                            <th>Type</th>
+                            <th>Quantity</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tradesBody">
+                        <!-- Trades will be injected here -->
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>
